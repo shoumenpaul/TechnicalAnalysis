@@ -101,6 +101,45 @@ are in progress.
 Execution instructions and validated analytical results
 will be added following implementation and testing.
 
+## Data Display and Visualization
+
+Customized R functions were developed to display historical stock data and calculated descriptive statistics for AAPL, MSFT, GOOGL, AMZN, and NVDA.
+
+The analysis covers daily trading observations from January 1 to December 31, 2025, using historical stock data obtained through Yahoo Finance.
+
+The visualization workflow includes:
+
+- Customized historical stock data tables.
+- Descriptive statistical summaries.
+- Historical stock price charts.
+- Twenty-day simple moving average charts.
+- Normalized stock performance comparisons.
+- Stock price distribution box plots.
+- Standard deviation comparisons.
+
+The charts are exported as high-resolution PNG images at 300 DPI. A combined PDF chart collection and a CSV statistical summary are also generated.
+
+### Execution Instructions
+
+From the TechnicalAnalysis RStudio project, run:
+
+```r
+source("Assignment_02/02_display_and_visualization.R")
+
+p8 <- prepare_display()
+
+display_stock(p8)
+
+display_statistics(p8)
+
+draw_chart(p8, "AAPL")
+
+files8 <- export_phase8(p8)
+```
+
+The output files are stored in the `Assignment_02/phase8_outputs` directory.
+
+The workflow includes validation checks for the portfolio size, trading observations, moving average calculations, normalized price indices, and exported files.
 ---
 
 **Author:** Shoumen Paul
