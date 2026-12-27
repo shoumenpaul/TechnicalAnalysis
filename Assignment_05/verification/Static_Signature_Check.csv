@@ -1,0 +1,10 @@
+Function,Expected_Arguments,Signature_Check,R_Execution
+sma,"data, period",MATCH,Pending local R run
+ema,"data, period",MATCH,Pending local R run
+macd,"data, short_period, long_period, signal_period",MATCH,Pending local R run
+stdev,data,MATCH,Pending local R run
+linreg,"regressionSource, regressionLength, regressionOffset",MATCH,Pending local R run
+rsi,"data, period",MATCH,Pending local R run
+stoch_rsi,"data, period, k_period, d_period",MATCH,Pending local R run
+crossover,"arr1, arr2",MATCH,Pending local R run
+crossunder,"arr1, arr2",MATCH,Pending local R run
