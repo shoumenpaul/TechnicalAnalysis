@@ -10,7 +10,7 @@
 | Course | BDA400 — Data Science Tools and Techniques |
 | Assignment | 6 (15% of course grade) |
 | Prepared | December 30, 2026 |
-| Status | Pre-GitHub integration; local Phase 4 approved |
+| Status | Initial repository upload and public access verified; final document update prepared |
 
 ## 1. Project overview
 
@@ -40,7 +40,7 @@ source("tests/test_trading_signals.R")
 source("tests/05_Final_Project_Verification.R")
 ```
 
-The second script is the proposed Phase 5 project audit; its actual result should be checked in `documentation/Phase5_Verification_Summary.csv`. The Phase 4 script verifies the fixed baseline, not every possible dashboard input.
+The second script is the Phase 5 project audit. The audit output is present in the repository file inventory; its actual results should be checked in `documentation/Phase5_Verification_Summary.csv`. The Phase 4 script verifies the fixed baseline, not every possible dashboard input.
 
 ## 3. Data collection and visualization
 
@@ -151,7 +151,9 @@ The highest rubric band mentions multiple data sources and exception handling. T
 | Screenshots/P03_S08_*; P03_S09_* | Monthly timeframe and indicator toggling |
 | tests/05_Final_Project_Verification.R | Phase 5 audit script |
 | documentation/Phase5_Verification_Summary.csv | Phase 5 audit output; actual results not supplied for independent review |
-| Screenshots/P05_S01_* through P05_S05_* | Inventory, script, result, CSV, README; student checklist marked complete |
+| Screenshots/P05_S01_* through P05_S04_* | Inventory, script, results and audit CSV screenshots staged |
+| Screenshots/P05_S06_* and P05_S07_* | Report and AI declaration screenshots staged |
+| P05_S11_GitHub_Repository and P05_S12_Public_Access_Verification | Signed-in and signed-out GitHub folder screenshots reviewed in conversation; student to retain locally |
 
 Screenshot prefixes permit the original PNG/WebP extensions. Keep only authentic evidence and the corrected S11 image. Earlier failed attempts may be retained locally for troubleshooting history. Before public upload, inspect screenshots for personal file paths, credentials or unrelated private information, and confirm rights to redistribute any historical dataset.
 
@@ -167,9 +169,22 @@ The course brief requires all R code in a repository, a cover page containing st
 
 https://github.com/shoumenpaul/TechnicalAnalysis/tree/main/Assignment_06
 
-**Pending:** commit, push, direct-link verification in a signed-out browser and instructor/public access. A previous attempt returned 404; this report does not claim the folder is online. Check that the repository is public as required by the brief, with permission to publish its contents; consult the instructor if public access is unsuitable.
+### Verified GitHub integration
 
-Retain `app.R`, all required indicator files, the README, approved evidence and documentation in Assignment_06. Ensure the evaluator can run the project from the stated directory without personal absolute paths. Review Git status before staging only intended Assignment_06 files; do not stage temporary backups, credentials or unrelated coursework. After sync, verify the direct URL and finalize the cover page before LMS upload.
+| Checkpoint | Result |
+|---|---|
+| Repository | shoumenpaul/TechnicalAnalysis |
+| Branch | main |
+| Initial assignment commit | `4fbf975` |
+| Commit message | Complete BDA400 Assignment 6 - R Shiny technical analysis dashboard |
+| Initial staging summary | 56 files changed; 1,890 insertions |
+| Direct assignment URL | Available in signed-in browser |
+| Public access | Verified using the student's signed-out Chrome Incognito screenshot |
+| LMS submission | Pending student upload |
+
+The earlier 404 is resolved. The GitHub folder and README rendered without requiring authentication; the screenshot shows the public Sign in / Sign up controls and the same assignment commit. This verifies public visibility of the assignment folder, not an instructor's actual review or execution of every file. The final revised report and cover page still need to replace their earlier copies in the local repository and be committed and pushed. The initial commit identifier above is a historical reference, not a prediction of the final documentation commit.
+
+Retain `app.R`, all required indicator files, the README, approved evidence and documentation in Assignment_06. Ensure the evaluator can run the project from the stated directory without personal absolute paths. Review Git status before staging only intended Assignment_06 files; do not stage temporary backups, credentials or unrelated coursework. After committing and pushing the revised documentation, recheck the direct URL and submit the revised cover page via the LMS.
 
 ### References
 
@@ -178,4 +193,5 @@ Retain `app.R`, all required indicator files, the README, approved evidence and 
 - R Project: https://www.r-project.org/
 - Shiny: https://shiny.posit.co/
 - Project sources: saved app.R and Phase 4 verification record; student approval dated December 30, 2026.
-- AI assistance: see the accompanying AI Assistance Declaration.
+- AI assistance: ChatGPT 6.2 Sol Medium (OpenAI), model confirmed by the student; see the accompanying AI Assistance Declaration.
+- GitHub integration evidence: student-provided staging screenshot and signed-in and signed-out repository screenshots for initial commit 4fbf975.
